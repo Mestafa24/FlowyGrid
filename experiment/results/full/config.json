@@ -1,0 +1,17 @@
+{
+  "profile": "full",
+  "episodes_per_stage": 10,
+  "train_horizon": 3600,
+  "eval_horizon": 1800,
+  "capacities": [
+    256,
+    1024,
+    4096
+  ],
+  "warmup": 256,
+  "seeds": [
+    11,
+    22,
+    33
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "obs_dim": 12,
+  "actions": 2,
+  "n_transitions": 21600,
+  "stages": [
+    {
+      "stage": 1,
+      "scenario": "normal",
+      "end_transition": 7200
+    },
+    {
+      "stage": 2,
+      "scenario": "rush",
+      "end_transition": 14400
+    },
+    {
+      "stage": 3,
+      "scenario": "normal",
+      "end_transition": 21600
+    }
+  ],
+  "behavior": "25% random requested action; otherwise queue-aware or cyclic",
+  "train_seed_first": 1001,
+  "train_seed_last": 1030,
+  "collect_wall_seconds": 132.17974169997615,
+  "fixed_log": true
+}

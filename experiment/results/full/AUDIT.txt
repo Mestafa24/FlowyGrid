@@ -1,0 +1,6 @@
+Audited 66 distinct SUMO episodes including 30 final tests and 36 checkpoint tests.
+21600 training transitions. Training log SHA-256 = ded48025c5980edf3071b804114176098ea59222d45bf01fc023ab6677c9797d
+Per-vehicle trip data and sampled queue traces agree with all episode aggregates.
+Verified complete scenario matrices, demand matching and stage 3 reuse.
+Training compute is checked from the saved counters. This is a consistency audit, not a rerun.
+Source = local execution
